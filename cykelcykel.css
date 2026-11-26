@@ -1,14 +1,33 @@
-.mormorSpark{
-    display:flex;
+.titel{
+    display: flex;
+    background-color: rgb(135, 244, 172);
+    text-align: center;
     justify-content: center;
     align-items: center;
-    width: 200px;
-    height: 200px;
 }
-h1{
+.bildMormor{
     display: flex;
     justify-content: center;
     align-items: center;
     text-align: center;
-
+    width: 1200px;
+    height: 700px;
+    border-radius: 10px;
+    margin: 20px;
+}
+.mormorSpark{
+    background-color:rgb(101, 221, 160);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.bildTreSparkcyklar{
+    display: flex;
+    height: 400px;
+    width: 600px;
+    border-radius: 10px;
+}
+.sparkcyklar{
+    background-color: rgb(101, 221, 160);
 }
