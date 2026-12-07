@@ -24,10 +24,15 @@
 }
 .bildTreSparkcyklar{
     display: flex;
+    justify-content: center;
+    align-items: center; 
     height: 400px;
     width: 600px;
     border-radius: 10px;
 }
 .sparkcyklar{
+    background-color: rgb(101, 221, 160);
+}
+.info{
     background-color: rgb(101, 221, 160);
 }
