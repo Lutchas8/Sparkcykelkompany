@@ -1,0 +1,19 @@
+const form = document.getElementById("form");
+
+form.addEventListener("submit", function (event) {
+  event.preventDefault();
+
+  const name = document.getElementById("username").value;
+  const password = document.getElementById("password").value;
+
+  console.log(name);
+  console.log(password);
+
+  if(name == "test" && password == "hej123"){
+    window.location.href = "hyrasparkcykel.html?namn=" + encodeURIComponent(name);
+  }
+  else{
+    alert("Fel användarnamn eller lösenord. Försök igen.");
+  }
+  
+})

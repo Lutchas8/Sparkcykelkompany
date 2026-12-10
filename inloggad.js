@@ -4,4 +4,4 @@ const namn = params.get("namn");
 
 const text = document.getElementById("välkommen");
 
-text.textContent = "Välkommen " + namn + "!";
+text.textContent = "Välkommen " + namn + "! ";

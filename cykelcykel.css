@@ -36,3 +36,15 @@
 .info{
     background-color: rgb(101, 221, 160);
 }
+#välkommen{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center; 
+    font-size: 30px;
+    padding-right: 200px;
+}
+.hyrasparkcykel{
+    background-color: rgb(101, 221, 160);
+    
+}
